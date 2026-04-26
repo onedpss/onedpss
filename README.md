@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**onedpss/onedpss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm [onedps](https://github.com/onedpss), a backend developer based in Russia.
 
-Here are some ideas to get you started:
+I'm working on all the ideas I can imagine.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is python, postgresql, fastapi, redis and docker.
+
+In addition to backend development, I like to create different bots for Telegram and discord.
+
+I have a few projects and I am constantly increasing their number.
+
+## Fun Facts:
+  * I've never had coffee
+  * Sword Art Online is my favorite anime
+  * The Vampire Diaries is my favorite serial
+  * **Hobbies:** gym, programming, pumping thinking
