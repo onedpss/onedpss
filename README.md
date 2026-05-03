@@ -1,12 +1,16 @@
 ## Hi there 👋
 
-I'm [onedps](https://github.com/onedpss), a backend developer based in Russia.
+I'm [onedps](https://github.com/onedpss), a Software Engineer based in Russia.
+
+I work with:
+ * Backend Development
+ * Telegram and Discord Bot development
 
 I'm working on all the ideas I can imagine.
 
 My main tech stack is python, postgresql, fastapi, redis and docker.
 
-In addition to backend development, I like to create different bots for Telegram and discord.
+In addition to all this, I like to create various programs to automate or simplify my work.
 
 I have a few projects and I am constantly increasing their number.
 
